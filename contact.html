@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Selebi-Phikwe Senior Secondary School</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        header {
+            background-color: #1a3e72;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            position: relative;
+        }
+        
+        .logo-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+        }
+        
+        .school-logo {
+            height: 80px;
+        }
+        
+        .logo-text {
+            font-size: 2em;
+            font-weight: bold;
+        }
+        
+        .motto {
+            font-style: italic;
+            margin-top: 10px;
+        }
+        
+        nav {
+            background-color: #2c5aa0;
+            padding: 10px 0;
+        }
+        
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+        
+        nav li {
+            margin: 0 15px;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 5px 10px;
+            border-radius: 3px;
+            transition: background-color 0.3s;
+        }
+        
+        nav a:hover {
+            background-color: #1a3e72;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .contact-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .contact-info {
+            flex: 1;
+            min-width: 300px;
+            background-color: #f5f5f5;
+            padding: 25px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .contact-form {
+            flex: 1;
+            min-width: 300px;
+            background-color: #f5f5f5;
+            padding: 25px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .contact-info h2, .contact-form h2 {
+            margin-top: 0;
+            color: #1a3e72;
+            border-bottom: 2px solid #1a3e72;
+            padding-bottom: 10px;
+        }
+        
+        .contact-item {
+            margin-bottom: 15px;
+        }
+        
+        .contact-item strong {
+            display: block;
+            margin-bottom: 5px;
+            color: #1a3e72;
+        }
+        
+        .map-container {
+            margin-top: 20px;
+        }
+        
+        form label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #1a3e72;
+        }
+        
+        form input, form textarea, form select {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ddd;
+            border-radius: 3px;
+            font-family: Arial, sans-serif;
+        }
+        
+        form textarea {
+            height: 120px;
+        }
+        
+        form button {
+            background-color: #1a3e72;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 3px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        
+        form button:hover {
+            background-color: #2c5aa0;
+        }
+        
+        .department-contacts {
+            margin-top: 40px;
+        }
+        
+        .departments {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .department {
+            flex: 1;
+            min-width: 250px;
+            background-color: #f5f5f5;
+            padding: 15px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .department h3 {
+            margin-top: 0;
+            color: #1a3e72;
+        }
+        
+        footer {
+            background-color: #1a3e72;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 30px;
+        }
+        
+        .footer-contact {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 15px;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+        
+        .footer-item {
+            margin: 0 15px;
+        }
+
+        .house-contacts {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .contact-row {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .contact-item {
+            flex: 1;
+            min-width: 250px;
+            background-color: #f5f5f5;
+            padding: 15px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        @media (max-width: 768px) {
+            .logo-container {
+                flex-direction: column;
+            }
+            
+            .contact-container {
+                flex-direction: column;
+            }
+
+            .contact-row {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div>
+                <div class="logo-text">SELEBI-PHIKWE SENIOR SECONDARY SCHOOL</div>
+                <div class="motto"><marquee>"Sedibeng Go iwa Ka Tsela"</marquee></div>
+            </div>
+        </div>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="homepage.html">Home</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="news.html">News</a></li>
+        </ul>
+    </nav>
+    
+    <div class="container">
+        <h1>Contact Us</h1>
+        <p>We welcome your inquiries and feedback. Please feel free to reach out to us through any of the following channels.</p>
+        
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2>General Information</h2>
+                
+                <div class="contact-item">
+                    <strong>Physical Address:</strong>
+                    <p>Selebi-Phikwe Senior Secondary School<br>
+                    Plot 1234, School Road<br>
+                    Selebi Phikwe, Botswana</p>
+                </div>
+                
+                <div class="contact-item">
+                    <strong>Postal Address:</strong>
+                    <p>Private Bag 002<br>
+                    Selebi Phikwe, Botswana</p>
+                </div>
+                
+                <div class="contact-item">
+                    <strong>Phone:</strong>
+                    <p>+267 260 1194 (Main Office)</p>
+                </div>
+                
+                <div class="contact-item">
+                    <strong>Fax:</strong>
+                    <p>+267 260 1195</p>
+                </div>
+                
+                <div class="contact-item">
+                    <strong>Email:</strong>
+                    <p>selibephikwesss@gov.bw</p>
+                </div>
+                <div class="contact-item">
+                    <strong>Office Hours:</strong>
+                    <p>Monday-Friday: 7:30 AM - 4:30 PM<br>
+                    Weekends & Public Holidays: Closed</p>
+                </div>  
+            </div>
+
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2>House Contacts</h2>
+                <p>For specific inquiries, you may contact the relevant House directly:</p>
+
+                <div class="house-contacts">
+                    <div class="contact-row">
+                        <div class="contact-item">
+                            <h3>SENGAPARILE</h3>
+                            <p><strong>Head Of House:</strong> Mr. G. Sentle</p>
+                            <p><strong>Phone:</strong> +267 260 1195</p>
+                        </div>
+                        <div class="contact-item">
+                            <h3>MONEPENEPE</h3>
+                            <p><strong>Head of House:</strong> Mr. B. Kelaeng</p>
+                            <p><strong>Phone:</strong> +267 260 1195</p>
+                        </div>
+                    </div>
+                    <div class="contact-row">
+                        <div class="contact-item">
+                            <h3>MARULA</h3>
+                            <p><strong>Head of House:</strong> Mr. N. Mokgolele</p>
+                            <p><strong>Phone:</strong> +267 260 1195</p>
+                        </div>
+                        <div class="contact-item">
+                            <h3>MATSWERE</h3>
+                            <p><strong>Head of House:</strong> Ms. J. Koswane</p>
+                            <p><strong>Phone:</strong> +267 260 1195</p>
+                        </div>
+                    </div>
+                    <div class="contact-row">
+                        <div class="contact-item">
+                            <h3>MOREMOGOLO</h3>
+                            <p><strong>Head of House:</strong> Mr. G. Judge</p>
+                            <p><strong>Phone:</strong> +267 260 1195</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div> 
+  
+    <footer>
+        <div class="footer-contact">
+            <div class="footer-item">
+                <strong>Address:</strong><br>
+                Private Bag 002<br>
+                Selebi Phikwe
+            </div>
+            <div class="footer-item">
+                <strong>Phone:</strong><br>
+                2601194
+            </div>
+            <div class="footer-item">
+                <strong>Fax:</strong><br>
+                2601195
+            </div>
+
+        </div>
+        <p>&copy; 2025 Selebi-Phikwe Senior Secondary School. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

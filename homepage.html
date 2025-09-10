@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selebi-Phikwe Senior Secondary School</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        header {
+            background-color: #1a3e72;
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            position: relative;
+        }
+        
+        .logo-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+        }
+        
+        .school-logo {
+            height: 80px;
+        }
+        
+        .logo-text {
+            font-size: 2em;
+            font-weight: bold;
+        }
+        
+        .motto {
+            font-style: italic;
+            margin-top: 10px;
+        }
+        
+        nav {
+            background-color: #2c5aa0;
+            padding: 10px 0;
+        }
+        
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+        
+        nav li {
+            margin: 0 15px;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 5px 10px;
+            border-radius: 3px;
+            transition: background-color 0.3s;
+        }
+        
+        nav a:hover {
+            background-color: #1a3e72;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .welcome {
+            display: flex;
+            align-items: center;
+            margin-bottom: 30px;
+            background-color: #f5f5f5;
+            padding: 20px;
+            border-radius: 5px;
+            gap: 20px;
+        }
+        
+        .welcome-text {
+            flex: 2;
+        }
+        
+        .head-image {
+            flex: 1;
+            text-align: center;
+        }
+        
+        .head-image img {
+            max-width: 200px;
+            border-radius: 5px;
+            border: 3px solid #1a3e72;
+        }
+        
+        .houses {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            margin-bottom: 30px;
+            gap: 15px;
+        }
+        
+        .house-card {
+            flex: 1;
+            min-width: 150px;
+            background-color: #f5f5f5;
+            padding: 15px;
+            border-radius: 5px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        .house-card h3 {
+            margin-top: 0;
+            color: #1a3e72;
+        }
+        
+        .marula { border-top: 5px solid #FFD700; } /* Yellow */
+        .matswere { border-top: 5px solid #FF0000; } /* Red */
+        .monepenepe { border-top: 5px solid #0000FF; } /* Blue */
+        .moremogolo { border-top: 5px solid #FFA500; } /* Orange */
+        .sengaparile { border-top: 5px solid #32CD32; } /* Lime */
+        
+        .quick-links {
+            display: flex;
+            justify-content: space-around;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        
+        .quick-link {
+            flex: 1;
+            min-width: 250px;
+            background-color: #f5f5f5;
+            padding: 15px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        
+        footer {
+            background-color: #1a3e72;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 30px;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 15px;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+        
+        .contact-item {
+            margin: 0 15px;
+        }
+        
+        @media (max-width: 768px) {
+            .logo-container {
+                flex-direction: column;
+            }
+            
+            .welcome {
+                flex-direction: column;
+            }
+            
+            .houses {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="Screenshot 2025-05-08 141347.png" alt="School Logo" class="school-logo">
+            <div>
+                <div class="logo-text">SELEBI-PHIKWE SENIOR SECONDARY SCHOOL</div>
+                <div class="motto"><marquee>"Sedibeng Go iwa Ka Tsela"</marquee></div>
+            </div>
+        </div>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="homepage.html">Home</a></li>
+            <li><a href="aboutus.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="news.html">News</a></li>
+        </ul>
+    </nav>
+    
+    <div class="container">
+        <div class="welcome">
+            <div class="welcome-text">
+                <h1>Welcome to SPSS  </h1>
+                <p>Selebi-Phikwe Senior Secondary School provides an atmosphere conducive for learning which develops staff and equips students with vital knowledge, values, and skills to meet the challenges of life.</p>
+                <p>We aim to develop individuals academically, socially, and morally so as to enable them to adapt to the dynamics of society by providing them with opportunities to explore and develop their talents, character, self-discipline and a sense of purpose.</p>
+            </div>
+            <div class="head-image">
+                <img src="Chakalisa.png" alt="School Head Mr. G.S Chakalisa">
+                <p>Mr. G.S Chakalisa<br>School Head</p>
+            </div>
+        </div>
+        
+        <h2>Our Houses</h2>
+        <div class="houses">
+            <div class="house-card marula">
+                <h3>Marula</h3>
+                <p>Head: Mr. N. Mokgolele</p>
+                <p>Slogan: "Together We Can"</p>
+                
+            </div>
+            
+            <div class="house-card matswere">
+                <h3>Matswere</h3>
+                <p>Head: Ms. J. Koswane</p>
+                <p>Slogan: "House of Excellence"</p>
+                
+            </div>
+            
+            <div class="house-card monepenepe">
+                <h3>Monepenepe</h3>
+                <p>Head: Mr. B. Kelaeng</p>
+                <p>Slogan: "Igniting Excellence"</p>
+                
+            </div>
+            
+            <div class="house-card moremogolo">
+                <h3>Moremogolo</h3>
+                <p>Head: Mr. G. Judge</p>
+                <p>Slogan: "Have a Dream and Live it"</p>
+                
+            </div>
+            
+            <div class="house-card sengaparile">
+                <h3>Sengaparile</h3>
+                <p>Head: Mr. G. Sentle</p>
+                <p>Slogan: "For a Good Cause"</p>
+                
+            </div>
+        </div>
+    
+    <footer>
+        <h3>Contact Information</h3>
+        <div class="contact-info">
+            <div class="contact-item">
+                <strong>Address:</strong><br>
+                Private Bag 002<br>
+                Selebi Phikwe
+            </div>
+            <div class="contact-item">
+                <strong>Phone:</strong><br>
+                2601194
+            </div>
+            <div class="contact-item">
+                <strong>Email:</strong><br>
+                selibephikwesss@gov.bw
+            </div>
+            <div class="contact-item">
+                <strong>Fax:</strong><br>
+                2601195
+            </div>
+        </div>
+        <p>&copy; 2025 Selebi-Phikwe Senior Secondary School. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
